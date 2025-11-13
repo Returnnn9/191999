@@ -1,0 +1,71 @@
+[00:00:00.985] Server  LOG      ✓ Ready in 621ms
+[00:00:03.527] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:12.584] Browser ERROR   uncaughtError: TypeError: onSubmit is not a function
+[00:00:41.796] Server  LOG      ✓ Compiled in 12ms
+[00:00:43.767] Browser ERROR   CreateAd: onSubmit prop is not a function undefined
+[00:02:29.475] Server  LOG      ✓ Compiled in 11ms
+[00:02:29.688] Browser ERROR   ./Downloads/next_migrated_project_final/app/components/CreateAd.jsx:5:13
+Parsing ecmascript source code failed
+  3 |
+  4 | // Тип объявления
+> 5 | export type Ad = {
+    |             ^^
+  6 |   id: string | number;
+  7 |   title: string;
+  8 |   description: string;
+
+Expected ',', got 'Ad'
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/next_migrated_project_final/app/components/CreateAd.jsx [Client Component Browser]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Client Component Browser]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Server Component]
+    ./Downloads/next_migrated_project_final/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/next_migrated_project_final/app/components/CreateAd.jsx [Client Component SSR]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Client Component SSR]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Server Component]
+    ./Downloads/next_migrated_project_final/app/page.jsx [Server Component]
+[00:02:38.688] Browser ERROR   ./Downloads/next_migrated_project_final/app/components/CreateAd.jsx:5:13
+Parsing ecmascript source code failed
+  3 |
+  4 | // Тип объявления
+> 5 | export type Ad = {
+    |             ^^
+  6 |   id: string | number;
+  7 |   title: string;
+  8 |   description: string;
+
+Expected ',', got 'Ad'
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/next_migrated_project_final/app/components/CreateAd.jsx [Client Component Browser]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Client Component Browser]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Server Component]
+    ./Downloads/next_migrated_project_final/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/next_migrated_project_final/app/components/CreateAd.jsx [Client Component SSR]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Client Component SSR]
+    ./Downloads/next_migrated_project_final/app/components/Marketplace.jsx [Server Component]
+    ./Downloads/next_migrated_project_final/app/page.jsx [Server Component]
+[00:03:19.953] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:30.792] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:37.463] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:49.560] Server  LOG      ✓ Compiled in 14ms
+[00:04:24.828] Server  LOG      ✓ Compiled in 5ms
+[00:04:44.948] Server  LOG      ✓ Compiled in 5ms
+[00:04:52.492] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:01.937] Browser ERROR   CreateAd: onSubmit prop is not a function undefined
+[00:05:52.702] Server  LOG      ✓ Compiled in 6ms
+[00:05:59.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:41.545] Server  LOG      ✓ Compiled in 10ms
+[00:06:51.879] Server  LOG      ✓ Compiled in 10ms
+[00:07:10.961] Server  LOG      ✓ Compiled in 8ms
+[00:08:03.611] Server  LOG      ✓ Compiled in 12ms
+[00:08:11.476] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:04.964] Server  LOG      ✓ Compiled in 11ms
+[00:09:40.871] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
